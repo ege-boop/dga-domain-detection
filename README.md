@@ -1,6 +1,5 @@
 # DGA Domain Detection
 
-[![tests](https://github.com/ege-boop/dga-domain-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/ege-boop/dga-domain-detection/actions)
 
 Detecting malware domains from the **domain name alone**. Many malware families use a *Domain Generation Algorithm (DGA)* to produce thousands of pseudo-random domains for reaching their command-and-control server, so blocklists can't keep up. This project builds classifiers that flag those domains from string features only, explains their predictions, and tests what happens when a **new malware family** appears that the model never saw.
 
